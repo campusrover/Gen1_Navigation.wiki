@@ -1,5 +1,5 @@
 [RTABMap ROS documentation. Start here before attempting anything with ROS](http://wiki.ros.org/rtabmap_ros)
-After reading the above carefully follow below and all should work. 
+<p> After reading the above carefully follow below and all should work.</p> 
 Turn on the robot (obviously)
 Command: roslaunch turtlebot_bringup minimal.launch
 
