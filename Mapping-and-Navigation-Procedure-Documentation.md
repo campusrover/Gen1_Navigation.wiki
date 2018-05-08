@@ -9,8 +9,8 @@ Command: roslaunch turtlebot_rviz_launchers view_robot.launch
 
 Start rtabmap
 Command: roslaunch rtabmap_ros demo_turtlebot_mapping.launch 
-If you want to erase the previous database (BE CAREFUL) launch with roslaunch rtabmap_ros demo_turtlebot_mapping.launch args:=”--delete_db_on_start
-If you want to run in localization only mode, where new data will not be added to the map rtabmap_ros demo_turtlebot_mapping.launch localization:=true
+* If you want to erase the previous database (BE CAREFUL) launch with roslaunch rtabmap_ros demo_turtlebot_mapping.launch args:=”--delete_db_on_start
+* If you want to run in localization only mode, where new data will not be added to the map rtabmap_ros demo_turtlebot_mapping.launch localization:=true
 
 Teleop around the environment and RTABMap will build the map:
 Teleop Command: roslaunch turtlebot_teleop keyboard_teleop.launch
